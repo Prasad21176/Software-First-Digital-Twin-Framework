@@ -1,0 +1,30 @@
+{
+  "worlds": 8,
+  "spread": 0.3,
+  "mean_rejection": {
+    "GMD (genuine-only, no sham labels)": 0.99,
+    "GMD (literature prior only, no patient data)": 0.9895999999999999,
+    "Isolation Forest": 0.9763,
+    "One-class SVM": 0.9905999999999999,
+    "Gradient boosting (supervised, 4 seen sham types)": 0.9450000000000001,
+    "Random forest (supervised, 4 seen sham types)": 0.9774,
+    "Logistic regression (supervised, 4 seen sham types)": 0.7982
+  },
+  "worst_world_rejection": {
+    "GMD (genuine-only, no sham labels)": 0.9832000000000001,
+    "GMD (literature prior only, no patient data)": 0.9832000000000001,
+    "Isolation Forest": 0.9544,
+    "One-class SVM": 0.9815999999999999,
+    "Gradient boosting (supervised, 4 seen sham types)": 0.868,
+    "Random forest (supervised, 4 seen sham types)": 0.9536000000000001,
+    "Logistic regression (supervised, 4 seen sham types)": 0.5856
+  },
+  "gmd_at_least_as_good_as_in_fraction_of_worlds": {
+    "GMD (literature prior only, no patient data)": 0.875,
+    "Isolation Forest": 1.0,
+    "One-class SVM": 0.5,
+    "Gradient boosting (supervised, 4 seen sham types)": 1.0,
+    "Random forest (supervised, 4 seen sham types)": 0.875,
+    "Logistic regression (supervised, 4 seen sham types)": 1.0
+  }
+}

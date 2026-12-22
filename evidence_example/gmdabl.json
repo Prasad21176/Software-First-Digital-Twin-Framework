@@ -1,0 +1,206 @@
+{
+  "GMD full": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.9885200000000001,
+      "sd": 0.0030613722413323267,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.9790000000000001,
+        "sd": 0.002236067977499792,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.9635999999999999,
+        "sd": 0.01436314728741582,
+        "n_seeds": 5
+      }
+    }
+  },
+  "no Isolation Forest (alpha=1)": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.9692400000000001,
+      "sd": 0.0034216954861588746,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.9790000000000001,
+        "sd": 0.004527692569068712,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.8672000000000001,
+        "sd": 0.016422545478700933,
+        "n_seeds": 5
+      }
+    }
+  },
+  "Isolation Forest only (alpha=0)": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.97172,
+      "sd": 0.006019302285149003,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.89,
+        "sd": 0.028731515797117305,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.9686,
+        "sd": 0.019112822920751418,
+        "n_seeds": 5
+      }
+    }
+  },
+  "no humidity-pressure coupling": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.9815999999999999,
+      "sd": 0.0032465366161495627,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.9332,
+        "sd": 0.018606450494384964,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.9747999999999999,
+        "sd": 0.015073154945133432,
+        "n_seeds": 5
+      }
+    }
+  },
+  "narrow membership (width 1.5)": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.9856,
+      "sd": 0.003802630668366284,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.9800000000000001,
+        "sd": 0.0018708286933869723,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.9480000000000001,
+        "sd": 0.01795828499606794,
+        "n_seeds": 5
+      }
+    }
+  },
+  "wide membership (width 4)": {
+    "sham_rejection_all_kinds": {
+      "mean": 0.9893599999999999,
+      "sd": 0.003112555220393672,
+      "n_seeds": 5
+    },
+    "per_kind": {
+      "shake_dry": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "drop": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "warm_water_shake": {
+        "mean": 0.976,
+        "sd": 0.0040000000000000036,
+        "n_seeds": 5
+      },
+      "hand_hold": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n_seeds": 5
+      },
+      "finger_squeeze": {
+        "mean": 0.9707999999999999,
+        "sd": 0.015385057685949716,
+        "n_seeds": 5
+      }
+    }
+  }
+}

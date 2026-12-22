@@ -1,0 +1,86 @@
+seed,variant,condition,sensitivity,specificity,auc
+0,FULL (fused + coupling + IF + learned weights + re-weighting),all sensors OK,0.9933110367892977,0.8934426229508197,0.9966555183946488
+0,FULL (fused + coupling + IF + learned weights + re-weighting),humidity sensor failed,0.9983277591973244,0.860655737704918,0.9941882778661111
+0,no humidity-pressure coupling,all sensors OK,0.9966555183946488,0.8770491803278688,0.9975053456878118
+0,no humidity-pressure coupling,humidity sensor failed,0.9983277591973244,0.860655737704918,0.9941882778661111
+0,no Isolation Forest (fusion only),all sensors OK,0.9581939799331104,0.9016393442622951,0.9881572454630188
+0,no Isolation Forest (fusion only),humidity sensor failed,0.9933110367892977,0.8852459016393442,0.9925845715225616
+0,Isolation Forest only,all sensors OK,0.9765886287625418,0.9180327868852459,0.9878282800592139
+0,Isolation Forest only,humidity sensor failed,0.9933110367892977,0.8524590163934426,0.9906244859915566
+0,equal weights (no learned weights),all sensors OK,0.9966555183946488,0.8852459016393442,0.9972175009594825
+0,equal weights (no learned weights),humidity sensor failed,1.0,0.8114754098360656,0.9936125884094523
+0,no re-weighting when a sensor fails,all sensors OK,0.9933110367892977,0.8934426229508197,0.9966555183946488
+0,no re-weighting when a sensor fails,humidity sensor failed,0.9966555183946488,0.8934426229508197,0.9941060365151597
+0,single sensor: accelerometer,all sensors OK,,,0.8650008224135096
+0,single sensor: gyroscope,all sensors OK,,,0.865096770656286
+0,single sensor: temperature,all sensors OK,,,0.7564559460496737
+0,single sensor: pressure,all sensors OK,,,0.9370853665222874
+0,single sensor: humidity,all sensors OK,,,0.806801359723669
+1,FULL (fused + coupling + IF + learned weights + re-weighting),all sensors OK,0.9766666666666667,0.9416666666666667,0.9941527777777778
+1,FULL (fused + coupling + IF + learned weights + re-weighting),humidity sensor failed,0.9933333333333333,0.875,0.9942361111111111
+1,no humidity-pressure coupling,all sensors OK,0.99,0.9416666666666667,0.9965416666666667
+1,no humidity-pressure coupling,humidity sensor failed,0.9883333333333333,0.8833333333333333,0.9942361111111111
+1,no Isolation Forest (fusion only),all sensors OK,0.9183333333333333,0.9333333333333333,0.9833888888888889
+1,no Isolation Forest (fusion only),humidity sensor failed,0.975,0.9166666666666666,0.9900277777777777
+1,Isolation Forest only,all sensors OK,0.9683333333333334,0.9083333333333333,0.98525
+1,Isolation Forest only,humidity sensor failed,0.99,0.8416666666666667,0.9890138888888889
+1,equal weights (no learned weights),all sensors OK,0.9833333333333333,0.95,0.9953055555555556
+1,equal weights (no learned weights),humidity sensor failed,0.9966666666666667,0.825,0.9929305555555555
+1,no re-weighting when a sensor fails,all sensors OK,0.9766666666666667,0.9416666666666667,0.9941527777777778
+1,no re-weighting when a sensor fails,humidity sensor failed,0.9816666666666667,0.9166666666666666,0.9941805555555555
+1,single sensor: accelerometer,all sensors OK,,,0.8499722222222222
+1,single sensor: gyroscope,all sensors OK,,,0.8654583333333334
+1,single sensor: temperature,all sensors OK,,,0.745361111111111
+1,single sensor: pressure,all sensors OK,,,0.9273611111111112
+1,single sensor: humidity,all sensors OK,,,0.8435138888888889
+2,FULL (fused + coupling + IF + learned weights + re-weighting),all sensors OK,0.9867109634551495,0.9491525423728814,0.9876400698237513
+2,FULL (fused + coupling + IF + learned weights + re-weighting),humidity sensor failed,0.9950166112956811,0.8559322033898306,0.9861478686862999
+2,no humidity-pressure coupling,all sensors OK,0.9916943521594684,0.9152542372881356,0.9882876288079284
+2,no humidity-pressure coupling,humidity sensor failed,0.9950166112956811,0.864406779661017,0.9861478686862999
+2,no Isolation Forest (fusion only),all sensors OK,0.9219269102990033,0.9322033898305084,0.9803479925671491
+2,no Isolation Forest (fusion only),humidity sensor failed,0.9867109634551495,0.9152542372881356,0.9850779886254857
+2,Isolation Forest only,all sensors OK,0.973421926910299,0.9152542372881356,0.9788980235373613
+2,Isolation Forest only,humidity sensor failed,0.9916943521594684,0.8305084745762712,0.9814671434202376
+2,equal weights (no learned weights),all sensors OK,0.9933554817275747,0.9322033898305084,0.9880342361619461
+2,equal weights (no learned weights),humidity sensor failed,0.9983388704318937,0.7966101694915254,0.9844163522720873
+2,no re-weighting when a sensor fails,all sensors OK,0.9867109634551495,0.9491525423728814,0.9876400698237513
+2,no re-weighting when a sensor fails,humidity sensor failed,0.9883720930232558,0.940677966101695,0.98603524973253
+2,single sensor: accelerometer,all sensors OK,,,0.8779210541134074
+2,single sensor: gyroscope,all sensors OK,,,0.8192606565685004
+2,single sensor: temperature,all sensors OK,,,0.7510698800608143
+2,single sensor: pressure,all sensors OK,,,0.940860971901571
+2,single sensor: humidity,all sensors OK,,,0.8365758207106256
+3,FULL (fused + coupling + IF + learned weights + re-weighting),all sensors OK,0.9916943521594684,0.8898305084745762,0.9902866152373444
+3,FULL (fused + coupling + IF + learned weights + re-weighting),humidity sensor failed,1.0,0.8220338983050848,0.9883861703924771
+3,no humidity-pressure coupling,all sensors OK,0.9950166112956811,0.8813559322033898,0.9913424179289374
+3,no humidity-pressure coupling,humidity sensor failed,0.9983388704318937,0.8728813559322034,0.9883861703924771
+3,no Isolation Forest (fusion only),all sensors OK,0.9568106312292359,0.8559322033898306,0.9760684723238922
+3,no Isolation Forest (fusion only),humidity sensor failed,0.9966777408637874,0.8559322033898306,0.9834168590573793
+3,Isolation Forest only,all sensors OK,0.9568106312292359,0.9067796610169492,0.9803057604594854
+3,Isolation Forest only,humidity sensor failed,0.9850498338870431,0.847457627118644,0.9834450137958219
+3,equal weights (no learned weights),all sensors OK,0.9983388704318937,0.9067796610169492,0.9910608705445125
+3,equal weights (no learned weights),humidity sensor failed,1.0,0.7711864406779662,0.9863167971169547
+3,no re-weighting when a sensor fails,all sensors OK,0.9916943521594684,0.8898305084745762,0.9902866152373444
+3,no re-weighting when a sensor fails,humidity sensor failed,0.9966777408637874,0.9067796610169492,0.988386170392477
+3,single sensor: accelerometer,all sensors OK,,,0.8692353173039022
+3,single sensor: gyroscope,all sensors OK,,,0.8236809505039697
+3,single sensor: temperature,all sensors OK,,,0.732811532180866
+3,single sensor: pressure,all sensors OK,,,0.9166197421025959
+3,single sensor: humidity,all sensors OK,,,0.7998620417816318
+4,FULL (fused + coupling + IF + learned weights + re-weighting),all sensors OK,0.9850249584026622,0.9243697478991597,0.9916106209538724
+4,FULL (fused + coupling + IF + learned weights + re-weighting),humidity sensor failed,0.9966722129783694,0.8403361344537815,0.9920300899061787
+4,no humidity-pressure coupling,all sensors OK,0.9916805324459235,0.9327731092436975,0.9912890280904375
+4,no humidity-pressure coupling,humidity sensor failed,0.9916805324459235,0.865546218487395,0.9920300899061787
+4,no Isolation Forest (fusion only),all sensors OK,0.9284525790349417,0.9327731092436975,0.9845775248535354
+4,no Isolation Forest (fusion only),humidity sensor failed,0.9816971713810316,0.9159663865546218,0.9914288510745396
+4,Isolation Forest only,all sensors OK,0.9633943427620633,0.9243697478991597,0.9783554020609907
+4,Isolation Forest only,humidity sensor failed,0.978369384359401,0.8823529411764706,0.9822145164222095
+4,equal weights (no learned weights),all sensors OK,0.9883527454242929,0.9411764705882353,0.9918203554300256
+4,equal weights (no learned weights),humidity sensor failed,0.9966722129783694,0.8151260504201681,0.9883667277227031
+4,no re-weighting when a sensor fails,all sensors OK,0.9850249584026622,0.9243697478991597,0.9916106209538724
+4,no re-weighting when a sensor fails,humidity sensor failed,0.978369384359401,0.9327731092436975,0.9917084970427439
+4,single sensor: accelerometer,all sensors OK,,,0.8666927669570323
+4,single sensor: gyroscope,all sensors OK,,,0.8657140060683175
+4,single sensor: temperature,all sensors OK,,,0.734713852263035
+4,single sensor: pressure,all sensors OK,,,0.9438610718829962
+4,single sensor: humidity,all sensors OK,,,0.7981095932549392

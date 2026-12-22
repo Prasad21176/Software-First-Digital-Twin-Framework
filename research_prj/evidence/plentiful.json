@@ -1,0 +1,12 @@
+{
+  "GMD (no sham labels)": {
+    "mean": 0.9883200000000001,
+    "sd": 0.003963836525387981,
+    "n_seeds": 5
+  },
+  "Gradient boosting (supervised, all sham types, many labels)": {
+    "mean": 0.9947199999999998,
+    "sd": 0.0019057806799314294,
+    "n_seeds": 5
+  }
+}

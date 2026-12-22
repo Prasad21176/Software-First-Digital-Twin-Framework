@@ -1,0 +1,14 @@
+# TimescaleDB for the time-series tables.   docker compose up -d
+# Then in .env:  DATABASE_URL=postgresql+psycopg2://bisc:bisc@localhost:5432/bisc
+# (Not exercised in the build environment — verify on your machine.)
+services:
+  db:
+    image: timescale/timescaledb:latest-pg16
+    environment:
+      POSTGRES_USER: bisc
+      POSTGRES_PASSWORD: bisc
+      POSTGRES_DB: bisc
+    ports: ["5432:5432"]
+    volumes: ["bisc_pgdata:/var/lib/postgresql/data"]
+volumes:
+  bisc_pgdata:

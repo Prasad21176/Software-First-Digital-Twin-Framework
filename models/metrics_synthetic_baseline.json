@@ -1,0 +1,128 @@
+{
+  "seed": 2026,
+  "data_source": "simulator-generated (simulation-validated only)",
+  "detector": {
+    "model": "GenuineManifoldDetector (no sham labels used for fitting or calibration)",
+    "n_train_genuine/cal_genuine/test": [
+      34958,
+      10041,
+      5500
+    ],
+    "test": {
+      "sensitivity": 0.9554,
+      "specificity": 0.978,
+      "accuracy": 0.9575,
+      "auc_roc": 0.9953,
+      "tp": 4778,
+      "fn": 223,
+      "tn": 488,
+      "fp": 11,
+      "threshold": 0.5596
+    },
+    "single_sensor_auc": {
+      "accelerometer": 0.8798,
+      "gyroscope": 0.8518,
+      "temperature": 0.7617,
+      "pressure": 0.9378,
+      "humidity": 0.8156
+    },
+    "isolation_forest_only": {
+      "auc_roc": 0.9907084715321464
+    },
+    "false_accept_rate_by_sham_kind": {
+      "drop": 0.0,
+      "finger_squeeze": 0.062,
+      "hand_hold": 0.0,
+      "shake_dry": 0.0,
+      "warm_water_shake": 0.0197
+    },
+    "humidity_sensor_failed": {
+      "sensitivity": 0.958,
+      "specificity": 0.976,
+      "auc_roc": 0.9948
+    },
+    "seconds": 26.3
+  },
+  "twin": {
+    "level1_logic_check": {
+      "sensitivity": 0.946,
+      "specificity": 0.98,
+      "accuracy": 0.9517,
+      "auc_roc": 0.9952,
+      "threshold": 0.5596
+    },
+    "h1_fidelity_pct_deviation (CIRCULAR w/ default reference!)": {
+      "accel_g": 1.17,
+      "temp_delta_c": 5.11,
+      "pressure_pa": 0.01
+    },
+    "segments_fasted": [
+      {
+        "segment": "oesophagus",
+        "enter_h": 0.0,
+        "leave_h": 0.003
+      },
+      {
+        "segment": "stomach",
+        "enter_h": 0.003,
+        "leave_h": 1.125
+      },
+      {
+        "segment": "small_intestine",
+        "enter_h": 1.125,
+        "leave_h": 5.156
+      },
+      {
+        "segment": "colon",
+        "enter_h": 5.156,
+        "leave_h": 28.94
+      }
+    ]
+  },
+  "optuna_best": {
+    "units": 8,
+    "lr": 0.009923721322752014,
+    "val_mae": 0.0292
+  },
+  "lstm": {
+    "test_mae": 0.025603551417589188,
+    "n_train": 8000,
+    "n_test": 1000,
+    "units": 8,
+    "params": 713,
+    "tflite_exports_kb": {
+      "none": 14.96,
+      "dynamic": 14.96,
+      "float16": 13.84
+    },
+    "deployed_variant": "dynamic",
+    "tflite_vs_keras": {
+      "max_abs_diff": 3.5762786865234375e-07,
+      "mean_abs_diff": 5.065026442707676e-08,
+      "pc_latency_ms_per_inference": 0.655
+    },
+    "note": "Latency is PC CPU latency, NOT nRF52840 latency. Model file size is not total RAM/flash footprint.",
+    "seconds": 160.8
+  },
+  "lstm_mcu_float32": {
+    "test_mae": 0.025603551417589188,
+    "n_train": 8000,
+    "n_test": 1000,
+    "units": 8,
+    "params": 713,
+    "tflite_kb": 14.96,
+    "tflite_vs_keras": {
+      "max_abs_diff": 3.5762786865234375e-07,
+      "mean_abs_diff": 5.065026442707676e-08,
+      "pc_latency_ms_per_inference": 1.245
+    },
+    "note": "Use this file for TensorFlow Lite Micro on nRF52840 (float32 ops). Verify arena size on the board/Renode."
+  },
+  "firmware_c_kernel": {
+    "features": 13,
+    "units": 8,
+    "weight_bytes_float32": 2852,
+    "macs_per_inference": 33320,
+    "note": "Portable C inference verified against Keras on the PC (tests/test_firmware_c.py). On-device latency/RAM must be MEASURED on the nRF52840 or in Renode; MAC count is exact, any time estimate is not."
+  }
+}

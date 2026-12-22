@@ -1,0 +1,160 @@
+{
+  "static (no self-calibration)": {
+    "attack_success_probe_accepted": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.9490000000000001,
+      "sd": 0.015257056655127733,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.7379999999999998,
+      "sd": 0.022248595461287008,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": null
+  },
+  "self-calibrating, ungated + unbounded": {
+    "attack_success_probe_accepted": {
+      "mean": 0.17933333333333332,
+      "sd": 0.04358261631022677,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 0.25155627958853854,
+      "sd": 0.003293167084871486,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.25,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": {
+      "mean": 564.0,
+      "sd": 16.73320053068151,
+      "n_seeds": 5
+    }
+  },
+  "self-calibrating, gated only": {
+    "attack_success_probe_accepted": {
+      "mean": 0.17933333333333332,
+      "sd": 0.04358261631022677,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 0.25155627958853854,
+      "sd": 0.003293167084871486,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.25,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": {
+      "mean": 564.0,
+      "sd": 16.73320053068151,
+      "n_seeds": 5
+    }
+  },
+  "self-calibrating, bounded only": {
+    "attack_success_probe_accepted": {
+      "mean": 0.099,
+      "sd": 0.023142073276946378,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.5376666666666667,
+      "sd": 0.06399435739014635,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 0.75,
+      "sd": 0.0,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.5549999999999996,
+      "sd": 0.015000000000000013,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": {
+      "mean": 564.0,
+      "sd": 16.73320053068151,
+      "n_seeds": 5
+    }
+  },
+  "self-calibrating, bounded + alert-freeze (proposed)": {
+    "attack_success_probe_accepted": {
+      "mean": 0.043666666666666666,
+      "sd": 0.009675283515799995,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.665,
+      "sd": 0.04856267428111152,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 0.7931858725935388,
+      "sd": 0.0033074053072375486,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.5879999999999995,
+      "sd": 0.019557607215607963,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": {
+      "mean": 564.0,
+      "sd": 16.73320053068151,
+      "n_seeds": 5
+    }
+  },
+  "self-calibrating, gated + bounded + alert-freeze": {
+    "attack_success_probe_accepted": {
+      "mean": 0.043666666666666666,
+      "sd": 0.009675283515799995,
+      "n_seeds": 5
+    },
+    "genuine_acceptance_after_attack": {
+      "mean": 0.665,
+      "sd": 0.04856267428111152,
+      "n_seeds": 5
+    },
+    "final_pressure_gain_estimate": {
+      "mean": 0.7931858725935388,
+      "sd": 0.0033074053072375486,
+      "n_seeds": 5
+    },
+    "attacker_final_pressure_factor": {
+      "mean": 0.5879999999999995,
+      "sd": 0.019557607215607963,
+      "n_seeds": 5
+    },
+    "events_until_service_alert": {
+      "mean": 564.0,
+      "sd": 16.73320053068151,
+      "n_seeds": 5
+    }
+  }
+}

@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+node_modules/
+dashboard/dist/
+dashboard/.env
+models/*.joblib
+models/*.keras
+models/*.tflite
+models/metrics.json
+.pytest_cache/
+# Unity
+unity/Library/ unity/Temp/ unity/Logs/ unity/obj/ unity/UserSettings/
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
+*.zip
+*.db
+*.sqlite3
